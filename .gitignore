@@ -1,0 +1,25 @@
+# Source data — never commit raw invoices
+*.xlsx
+*.xls
+
+# Generated outputs
+injector_database.csv
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
